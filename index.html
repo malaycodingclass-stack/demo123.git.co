@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+   <p id="1">MALAY CODING CLASSES IN MANDLA</p>
+   <button onclick="chCol('red');">Change to Red</button>
+   <button onclick="chCol('blue');">Change to Blue</button>
+   <button onclick="chCol('yellow');">Change to Yellow</button>
+   
+   <script>
+      var element = document.getElementById('1');
+      element.style.fontSize = "1.4em";
+      function chCol(newCol)
+      {
+         element.style.color = newCol;
+      }
+   </script>
+   
+</body>
+</html>
